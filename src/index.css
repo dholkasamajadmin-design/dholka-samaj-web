@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary-red: #8b0000;
+    --primary-red-light: #991b1b;
+    --primary-red-dark: #450a0a;
+    --gold: #d4af37;
+    --gold-light: #f3d579;
+    --gold-dark: #997519;
+    --bg-cream: #FDFBF7;
+    --bg-cream-card: #FFFFFF;
+  }
+
+  body {
+    background-color: #FDFBF7;
+    color: #1c1917;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  #root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.font-gujarati {
+  font-family: 'Noto Sans Gujarati', 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+/* Glassmorphism with gold & temple red accents */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+}
+
+.glass-panel-dark {
+  background: rgba(69, 10, 10, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #d4af37 0%, #f9e18b 50%, #b8860b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.red-gold-gradient {
+  background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 50%, #b45309 100%);
+}
+
+.gold-border {
+  border-color: rgba(212, 175, 55, 0.45);
+}
+
+.gold-glow {
+  box-shadow: 0 0 20px -3px rgba(212, 175, 55, 0.35);
+}
+
+/* Traditional temple background subtle pattern */
+.bg-mandala {
+  background-color: #FDFBF7;
+  background-image: radial-gradient(rgba(212, 175, 55, 0.15) 1px, transparent 1px), radial-gradient(rgba(153, 27, 27, 0.08) 1px, #FDFBF7 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1ede4;
+}
+::-webkit-scrollbar-thumb {
+  background: #991b1b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Pulse animation for visitor count */
+@keyframes softPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.75; transform: scale(1.08); }
+}
+
+.pulse-badge {
+  animation: softPulse 2.5s infinite ease-in-out;
+}
